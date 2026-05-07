@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style3.css">
+    <script src="https://kit.fontawesome.com/92d70a2fd8.js" crossorigin="anonymous">    
+    </script>
+</head>
+<body>
+    <div class="header">
+    <div class="container">
+    <div class="navbar">
+    <nav class="nav">
+        <ul id="MenuItems">
+            <li><a href="index.html#home">Home</a></li>
+             <li><a href="index.html#products">Products</a></li>
+             <li><a href="Cart.html">Cart</a></li>
+             <li><a href="index.html#testimonial">Testimonial</a></li>
+              <li><a href="index.html#about">About Us</a></li>
+              </div>
+              </nav>
+        </ul>
+        
+</div>
+    <div class="header1">
+        <p class="logo1">UniWear</p>
+        <div class="cart"><i class="fa-solid fa-cart-arrow-down"></i><p id="count">0</p>
+        </div>
+    </div>
+    <div class="container1">
+        <div id="root"></div>
+    <div class="sidebar">
+        <div class="head"><p> My Cart</p></div>
+            <div id="cartItem">Your cart is empty</div>
+            <div class="foot">
+                <h3>Total</h3>
+                <h2 id="total">₱0.00</h2>
+             </div>
+    </div>
+    <script src="cart.js"></script>
+
+    <!-- Navbar Mobile Menu Toggle -->
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navbarMenu = document.getElementById('MenuItems');
+
+        if (hamburger) {
+            hamburger.addEventListener('click', function() {
+                navbarMenu.classList.toggle('active');
+            });
+
+            // Close menu when a link is clicked
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.addEventListener('click', function() {
+                    navbarMenu.classList.remove('active');
+                });
+            });
+        }
+    </script>
+</body>
